@@ -96,10 +96,12 @@ Objects Life Cycle in Heap<br>
 
  java -Xms512m -Xmx1024m JavaApp<br>
 
+### Java Stack Size
+Size of a Java thread. If a project has a lot of threads processing, try reduce this stack size to avoid running out of memory.<br>
      
-
- 
- 
+### Java Heap Size
+The default value for heap size, perm gen, or stack size is differ from different JVMs.<br> 
+The best practice is always defining your own value.<br>
  
 
 
