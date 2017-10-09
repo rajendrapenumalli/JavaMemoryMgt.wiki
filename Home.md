@@ -87,7 +87,7 @@ Objects Life Cycle in Heap<br>
 
 ### REST Context: Short lived Stateless Objects vs Long lived Stateful Objects  -Memory Usage<br>
    Stateless (JSON/XML) objects shortlived in memory<br>
-   Stateless (JSON/XML) objects long lived in memory<br>
+   Stateful (JSON/XML) objects long lived in memory<br>
 
 
      
