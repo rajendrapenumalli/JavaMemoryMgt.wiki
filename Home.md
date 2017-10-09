@@ -89,6 +89,12 @@ Objects Life Cycle in Heap<br>
    Stateless (JSON/XML) objects shortlived in memory<br>
    Stateful (JSON/XML) objects long lived in memory<br>
 
+### JVM Tuning Setting Xms and Xmx
+
+-Xms<size> - Set initial Java heap size
+-Xmx<size> - Set maximum Java heap size
+
+ java -Xms512m -Xmx1024m JavaApp
 
      
 
