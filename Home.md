@@ -85,7 +85,7 @@ Objects Life Cycle in Heap<br>
 ### Concept of Thread Contention:
 > Thread contention is a condition where one thread is waiting for a lock/object that is currently being held by another thread. Therefore, this waiting thread cannot use that object until the other thread has unlocked that particular object.
 
-### Short lived Stateless Objects vs Long lived Stateful Objects  -Memory Usage<br>
+### REST Context: Short lived Stateless Objects vs Long lived Stateful Objects  -Memory Usage<br>
    Stateless (JSON/XML) objects shortlived in memory<br>
    Stateless (JSON/XML) objects long lived in memory<br>
 
