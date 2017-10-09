@@ -91,10 +91,10 @@ Objects Life Cycle in Heap<br>
 
 ### JVM Tuning Setting Xms and Xmx
 
--Xms<size> - Set initial Java heap size
--Xmx<size> - Set maximum Java heap size
+-Xms<size> - Set initial Java heap size<br>
+-Xmx<size> - Set maximum Java heap size<br>
 
- java -Xms512m -Xmx1024m JavaApp
+ java -Xms512m -Xmx1024m JavaApp<br>
 
      
 
