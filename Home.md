@@ -103,7 +103,12 @@ Size of a Java thread. If a project has a lot of threads processing, try reduce 
 The default value for heap size, perm gen, or stack size is differ from different JVMs.<br> 
 The best practice is always defining your own value.<br>
  
-
+### Suggested Java Memory
+Below is my suggested value for a small to medium Java application</br>
+Heap = -Xms512m -Xmx1024m</br>
+PermGen = -XX:PermSize=64m -XX:MaxPermSize=128m</br>
+Thread = -Xss512k</br>
+P.S For most Java projects, 512k for a thread is sufficient.</br>
 
 
 
