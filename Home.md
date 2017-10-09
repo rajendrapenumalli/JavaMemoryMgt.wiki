@@ -1,0 +1,96 @@
+# Welcome to the JavaMemoryMgt wiki!
+JVM<br>
+Stack<br>
+StackFarme<br>
+StackTrace<br>
+How to Change Stack Size<br>
+Heap<br>
+Heapdump<br>
+How to Change Heap Size<br>
+
+Garbage Collection<br>
+Program Life Cycle<br>
+   When Stack Will be Created</br>
+   When Heap Will be Created</br>
+   When Stack Will be cleared</br>
+   When Heap Will be cleared</br>
+Components of JVM Memory</br>
+
+JVM Arguments to Set Memory Values:<br>
+       -Xss : Stack<br>
+       -Xmx : Man Heap Memory <br>
+       -Xms : Min Heap Memory<br>
+       -Xmn : Min Young gen Heap memory<br>
+Note: for Efficient GC -Xmn Must be less than -Xmx<br>
+
+Thread Processors<br>
+Heap Memory Mgt in Single threaded Scenario</br>
+Stack Memory Mgt in Single threaded Scenario</br>
+Heap Memory Mgt in Multithreaded Scenario</br>
+Stack Memory Mgt in Multithreaded Scenario</br>
+
+Thread</br>
+Thread Processors</br>
+Thread Synchronisation</br>
+Sharing Memory B/w Threads<br>
+
+### GC 2 Threads<br>
+    1. One Light Weight Thread for Cleanup of Young Generation<br> 
+ 
+### Simulations
+    2. One for Full GC to sweep entire heap<br> 
+ 
+### Simulations:  
+1. Simulate Stack Over Flow Exception and Collect Stack Trace<br>
+2. Simulate java.lang.OutOfMemoryError <br>
+3. Simulate OutOfMemoryError and Collect HeapDump <br>
+
+### Relation between Processor Bitness and Max Stack and Heap Memory<br>
+   32 bit Processor<br>
+   64 bit Processor<br>
+
+Objects Life Cycle in Heap<br>
+    new operator creates object in heap memory in specific scope<br>
+
+### Tools to Collect Heapdump<br>
+      JMAP</br>
+      JHAT</br>
+
+### Querying Heap Memory in a Programmatic way Using</br>:
+      runtime.maxmemory()<br>
+      runtime.totalmemory()<br>
+      runtime.freememory()<br>
+
+### Quick Fix For Memory Leaks and Plan of Action
+      Restart Server</br>
+      Increase Heap</br>
+      Capture Heap And Analyse Root Cause and Fix it</br>
+
+### Best Practices for Production Projects:
+      Set Xms==Xmx
+
+### Memeory Impact on Server Performance
+    1. Heap will be filled fast, due to thread contention
+    2. GC frequency Increases
+    3. Increase in GC causes JVM Pauses 
+    4. This Leads to Slow System Response.
+
+### Surprises
+     Rarely total memory consumption of VM may exceed value of -Xmx
+
+### Tools to Monitor Java Process Memory:<br>
+     Linux:   top Command<br>
+     Windows: Task Manager<br>
+
+
+
+
+     
+
+ 
+ 
+ 
+
+
+
+
