@@ -110,7 +110,7 @@ PermGen = -XX:PermSize=64m -XX:MaxPermSize=128m</br>
 Thread = -Xss512k</br>
 P.S For most Java projects, 512k for a thread is sufficient.</br>
 
-Important Point<br>
+### Important Point<br>
 Do not expect JVM will assign the optimal values for your Java application. 
 The best practice is found out your memory detail
 
