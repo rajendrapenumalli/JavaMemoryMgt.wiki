@@ -16,6 +16,9 @@ Program Life Cycle<br>
    When Heap Will be cleared</br>
 Components of JVM Memory</br>
 
+
+
+
 JVM Arguments to Set Memory Values:<br>
        -Xss : Stack<br>
        -Xmx : Man Heap Memory <br>
@@ -114,3 +117,5 @@ P.S For most Java projects, 512k for a thread is sufficient.</br>
 Do not expect JVM will assign the optimal values for your Java application. 
 The best practice is found out your memory detail
 
+###References
+1. https://cdn.journaldev.com/wp-content/uploads/2014/08/Java-Heap-Stack-Memory.png
